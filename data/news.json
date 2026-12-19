@@ -1,14 +1,11 @@
 {
   "updated_at": "2026-12-19T05:18:55.445476Z",
-  "checked_at": "2026-12-19T05:47:09.704278Z",
+  "checked_at": "2026-12-19T14:11:39.105036Z",
   "last_successful_check_at": "2026-12-19T05:47:09.704278Z",
   "source_status": {
     "sse": {
-      "discovered": 400,
-      "attempted": 15,
-      "extracted": 0,
-      "status": "ok",
-      "rejected": 15
+      "status": "failed",
+      "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
     },
     "miit": {
       "status": "ok",
@@ -46,7 +43,7 @@
     }
   },
   "new_articles": 0,
-  "successful_sources": 6,
+  "successful_sources": 5,
   "content_mode": "official_full_text_zh_with_attachments",
   "backfill_days": 7,
   "category_limits": {
