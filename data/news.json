@@ -1,12 +1,12 @@
 {
   "updated_at": "2026-12-24T06:12:17.029378Z",
-  "checked_at": "2026-12-24T06:12:17.029378Z",
+  "checked_at": "2026-12-24T06:54:20.446632Z",
   "last_successful_check_at": "2026-12-23T16:33:48.219948Z",
   "source_status": {
     "sse": {
       "discovered": 400,
-      "attempted": 41,
-      "extracted": 9,
+      "attempted": 32,
+      "extracted": 0,
       "status": "ok",
       "rejected": 32
     },
@@ -19,8 +19,8 @@
     "stats": {
       "status": "ok",
       "discovered": 15,
-      "attempted": 1,
-      "extracted": 1,
+      "attempted": 0,
+      "extracted": 0,
       "rejected": 0
     },
     "csrc_regulatory": {
@@ -42,7 +42,7 @@
       "rejected": 0
     }
   },
-  "new_articles": 10,
+  "new_articles": 0,
   "successful_sources": 5,
   "content_mode": "official_full_text_zh_with_attachments",
   "backfill_days": 7,
