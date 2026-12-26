@@ -1,20 +1,20 @@
 {
   "updated_at": "2026-12-26T05:57:09.120913Z",
-  "checked_at": "2026-12-26T05:57:09.120913Z",
-  "last_successful_check_at": "2026-12-26T05:57:09.120913Z",
+  "checked_at": "2026-12-26T06:46:16.736467Z",
+  "last_successful_check_at": "2026-12-26T06:46:16.736467Z",
   "source_status": {
     "sse": {
       "discovered": 400,
-      "attempted": 48,
-      "extracted": 16,
+      "attempted": 32,
+      "extracted": 0,
       "status": "ok",
       "rejected": 32
     },
     "miit": {
       "status": "ok",
       "discovered": 29,
-      "attempted": 7,
-      "extracted": 2
+      "attempted": 5,
+      "extracted": 0
     },
     "stats": {
       "status": "ok",
@@ -45,7 +45,7 @@
       "rejected": 0
     }
   },
-  "new_articles": 18,
+  "new_articles": 0,
   "successful_sources": 6,
   "content_mode": "official_full_text_zh_with_attachments",
   "backfill_days": 7,
