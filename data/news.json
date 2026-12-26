@@ -1,14 +1,11 @@
 {
   "updated_at": "2026-12-26T05:57:09.120913Z",
-  "checked_at": "2026-12-26T06:46:16.736467Z",
+  "checked_at": "2026-12-26T14:56:08.038256Z",
   "last_successful_check_at": "2026-12-26T06:46:16.736467Z",
   "source_status": {
     "sse": {
-      "discovered": 400,
-      "attempted": 32,
-      "extracted": 0,
-      "status": "ok",
-      "rejected": 32
+      "status": "failed",
+      "error": "HTTPSConnectionPool(host='query.sse.com.cn', port=443): Read timed out. (read timeout=30)"
     },
     "miit": {
       "status": "ok",
@@ -46,7 +43,7 @@
     }
   },
   "new_articles": 0,
-  "successful_sources": 6,
+  "successful_sources": 5,
   "content_mode": "official_full_text_zh_with_attachments",
   "backfill_days": 7,
   "category_limits": {
